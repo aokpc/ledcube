@@ -30,3 +30,9 @@ const int16_t scene1[] = {
 };
 render_tvg(scene1);
 ```
+
+### test
+
+```sh
+python tvg/tvg_test.py tvg/tvg_test_FILENAME.cpp
+```
